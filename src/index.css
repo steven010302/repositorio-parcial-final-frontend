@@ -1,0 +1,56 @@
+/* reset global de estilos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* asegurar que root ocupe toda la pantalla */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* estilos base del body */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* contenedor raiz de react */
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+/* contenedor de la aplicacion que mantiene layout vertical */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-wrapper > div:last-child {
+  flex: 1;
+}
+
+/* scrollbar personalizada para navegadores webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
